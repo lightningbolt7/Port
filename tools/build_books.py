@@ -109,15 +109,15 @@ MANUAL_BOOKS = [
 # What I'm reading right now, when it's newer than the export (empty = use the export's shelf)
 MANUAL_READING = [
     {
-        "id": "manual-vacuum-diagrams",
-        "title": "Vacuum Diagrams",
-        "series": "Xeelee Sequence",
-        "seriesNo": "5",
-        "author": "Stephen Baxter",
-        "pages": 460,
-        "year": "1997",
-        "cover": "https://covers.openlibrary.org/b/id/44098-L.jpg",
-        "goodreads": "https://www.goodreads.com/search?q=Vacuum+Diagrams+Stephen+Baxter",
+        "id": "manual-there-is-no-antimemetics-division",
+        "title": "There Is No Antimemetics Division",
+        "series": None,
+        "seriesNo": None,
+        "author": "qntm",
+        "pages": 272,
+        "year": "2025",
+        "cover": "https://covers.openlibrary.org/b/id/14849629-L.jpg",
+        "goodreads": "https://www.goodreads.com/search?q=There+Is+No+Antimemetics+Division+qntm",
     },
 ]
 
