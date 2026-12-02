@@ -104,20 +104,45 @@ MANUAL_BOOKS = [
         "cover": "https://covers.openlibrary.org/b/id/15215660-L.jpg",
         "goodreads": "https://www.goodreads.com/search?q=Slow+Gods+Claire+North",
     },
-]
-
-# What I'm reading right now, when it's newer than the export (empty = use the export's shelf)
-MANUAL_READING = [
     {
         "id": "manual-there-is-no-antimemetics-division",
         "title": "There Is No Antimemetics Division",
         "series": None,
         "seriesNo": None,
         "author": "qntm",
+        "rating": 3.5,
+        "review": (
+            "I'm new to the SCP genre, and from reading this book, it seems the key to this kind of writing is "
+            "withholding information. That withholding, the feeling of not knowing, is what creates the eerie "
+            "atmosphere. Although it worked on me to an extent, I was disappointed to see an entire subchapter almost "
+            "completely redacted. And since it was a short read, the ending felt rushed and a bit convoluted.\n\n"
+            "On the plus side, this is one of those books you can't put down, thanks to the mysteries and "
+            "thought-provoking ideas it presents. The concept of antimemes is so grand, and the way the author scales "
+            "and builds around it is impressive and intriguing. I loved reading about the different unknowns/anomalies "
+            "and how obscure they were (especially the one that makes people forget how to ride a bicycle). Apart from "
+            "the ending, the book was well-paced and kept me hooked on what would happen next. I can definitely see it "
+            "being a hit among people familiar with the genre. Overall, it was a good read."
+        ),
+        "dateRead": "2026-12-02",
         "pages": 272,
         "year": "2025",
         "cover": "https://covers.openlibrary.org/b/id/14849629-L.jpg",
         "goodreads": "https://www.goodreads.com/search?q=There+Is+No+Antimemetics+Division+qntm",
+    },
+]
+
+# What I'm reading right now, when it's newer than the export (empty = use the export's shelf)
+MANUAL_READING = [
+    {
+        "id": "manual-timelike-infinity",
+        "title": "Timelike Infinity",
+        "series": "Xeelee Sequence",
+        "seriesNo": "2",
+        "author": "Stephen Baxter",
+        "pages": 253,
+        "year": "1992",
+        "cover": "https://covers.openlibrary.org/b/id/13752042-L.jpg",
+        "goodreads": "https://www.goodreads.com/search?q=Timelike+Infinity+Stephen+Baxter",
     },
 ]
 

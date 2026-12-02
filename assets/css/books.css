@@ -223,7 +223,7 @@
 .book__read { font-size: 13.5px; color: var(--text-faint); }
 .book__review { margin: 16px 0 0; }
 .book__review p {
-  font-size: 15px; line-height: 1.65; color: var(--text-muted);
+  font-size: 15px; line-height: 1.65; color: var(--text-muted); white-space: pre-line; /* keeps a review's paragraph breaks */
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; line-clamp: 5; overflow: hidden;
 }
 .book.is-expanded .book__review p { -webkit-line-clamp: unset; line-clamp: unset; display: block; }
