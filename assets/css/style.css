@@ -1255,9 +1255,7 @@ svg .fill { fill: currentColor; stroke: none; }
   display: grid; grid-template-columns: auto 1fr; gap: 12px 40px; align-items: start;
 }
 .beyond h3 { font: 600 12.5px/1.9 var(--font-sans); text-transform: uppercase; letter-spacing: .05em; color: var(--text-faint); }
-.beyond ul { display: grid; grid-template-columns: repeat(6, 1fr); gap: 28px 40px; }
-.beyond li { grid-column: span 2; }
-.beyond li.lift, .beyond li.reading { grid-column: span 3; } /* the two illustrated hobbies share a row */
+.beyond ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 40px; } /* the two illustrated hobbies share a row */
 .beyond li { font-size: 15px; color: var(--text-muted); }
 .beyond__k { display: block; color: var(--text); font-weight: 600; margin-bottom: 2px; }
 .beyond__k .listen { margin-left: 8px; vertical-align: 1px; }
@@ -1686,7 +1684,6 @@ html.bolt-cursor :is(input, textarea) { cursor: text; }
   .timeline-toggle__arrow { left: 5.5px; }
   .timeline-toggle__range { display: none; }
   .beyond ul { grid-template-columns: 1fr; gap: 16px; }
-  .beyond li, .beyond li.lift, .beyond li.reading { grid-column: auto; }
   /* phones: the book sits above the text so the bookshelf pill has the full width */
   .beyond .reading__link { flex-direction: column; align-items: stretch; gap: 4px; }
   .book-open { order: -1; justify-content: flex-start; height: 80px; }

@@ -1075,7 +1075,6 @@ const SPECIALITIES = [
   { icon: "medal", title: "3× Hackathon Podium", sub: "HackUTD · TAMUhack · Axxess", scroll: "#journey" },
   { icon: "code", title: "Self-taught Full-Stack", sub: "Zero to shipped in one summer", scroll: "#projects" },
   { icon: "coin", title: "Coin Collector", sub: "Numismatics: old is gold", scroll: ".beyond" },
-  { icon: "pen", title: "Novelist in Progress", sub: "Writing Golden Amulet", scroll: ".beyond" },
 ];
 
 const CHIP_ICONS = {
@@ -1088,7 +1087,6 @@ const CHIP_ICONS = {
   code: '<path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/>',
   barbell: '<path d="M2 12h20M6 7v10M9 5.5v13M18 7v10M15 5.5v13"/>',
   coin: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.5"/><path d="M12 9.5v5"/>',
-  pen: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
   wrench: '<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.4 2.4-2.6-.4-.4-2.6Z"/>',
   book: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M9 7h7"/>',
 };
