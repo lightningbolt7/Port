@@ -129,20 +129,49 @@ MANUAL_BOOKS = [
         "cover": "https://covers.openlibrary.org/b/id/14849629-L.jpg",
         "goodreads": "https://www.goodreads.com/search?q=There+Is+No+Antimemetics+Division+qntm",
     },
-]
-
-# What I'm reading right now, when it's newer than the export (empty = use the export's shelf)
-MANUAL_READING = [
     {
         "id": "manual-timelike-infinity",
         "title": "Timelike Infinity",
         "series": "Xeelee Sequence",
         "seriesNo": "2",
         "author": "Stephen Baxter",
+        "rating": 3.5,
+        "review": (
+            "This is one of those way-ahead-of-its-time books that pioneered the ones that came after it. It left me "
+            "with more questions than I started with. I'm a hard sci-fi enjoyer (the genre is what got me into "
+            "reading). It proposed intriguing and thought-provoking ideas (the wormhole experiment had me thinking all "
+            "day) , although I'd be lying if I said I understood all of them. I had to do research outside the book to "
+            "understand it, which I liked, for example on Grand Unified Theory, vacuum decay, etc.\n\n"
+            "I believe well-executed hard sci-fi is the best of its genre. Unfortunately, this did not meet my "
+            "expectations. The pacing wasn't consistent: at times the reading went smoothly, and then it would "
+            "suddenly dump hard sci-fi elements, catching me off guard. I wish some of the concepts were explained "
+            "more, but that's part and parcel of hard sci-fi. A book that shares some of its concepts and flow, and "
+            "executes all of them well, is The Three-Body Problem. The concepts there did not require outside research "
+            "and felt more natural.\n\n"
+            "Focusing on the pros, I liked the vast scale it projected for such a short read. It creates an eeriness "
+            "around the unknown, which I also liked. Overall, although it was a mediocre read, I would love to indulge "
+            "more in this universe and read its sequel."
+        ),
+        "dateRead": "2026-12-22",
         "pages": 253,
         "year": "1992",
         "cover": "https://covers.openlibrary.org/b/id/13752042-L.jpg",
         "goodreads": "https://www.goodreads.com/search?q=Timelike+Infinity+Stephen+Baxter",
+    },
+]
+
+# What I'm reading right now, when it's newer than the export (empty = use the export's shelf)
+MANUAL_READING = [
+    {
+        "id": "manual-ring",
+        "title": "Ring",
+        "series": "Xeelee Sequence",
+        "seriesNo": "4",
+        "author": "Stephen Baxter",
+        "pages": 443,
+        "year": "1994",
+        "cover": "https://covers.openlibrary.org/b/id/8740882-L.jpg",
+        "goodreads": "https://www.goodreads.com/book/show/66788.Ring",
     },
 ]
 
